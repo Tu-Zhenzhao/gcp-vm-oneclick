@@ -1,0 +1,6 @@
+.DS_Store
+*.key
+*.pem
+*_key
+*_key.pub
+ssh_keys.txt
